@@ -1,6 +1,7 @@
 package util;
 
 public enum Filename {
+    INPUTTEST2("input0_2.txt"),
     INPUTTEST("input0.txt"),
     INPUT("input.txt");
 
